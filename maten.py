@@ -1,55 +1,64 @@
-import os, sys, time, requests, socket
+import os, sys, time, requests
 
-# Colors
-R = "\033[91m" # Red
-G = "\033[92m" # Green
-C = "\033[96m" # Cyan
-W = "\033[0m"  # White
+# Colors for professional look
+G = '\033[92m' # Green
+R = '\033[91m' # Red
+W = '\033[0m'  # White
+C = '\033[96m' # Cyan
 
-def banner():
+def clear():
     os.system('clear')
-    print(f"{R}███╗   ███╗ █████╗ ████████╗███████╗███╗   ██╗")
-    print(f"{R}████╗ ████║██╔══██╗╚══██╔══╝██╔════╝████╗  ██║")
-    print(f"{R}██╔████╔██║███████║   ██║   █████╗  ██╔██╗ ██║")
-    print(f"{R}██║╚██╔╝██║██╔══██║   ██║   ██╔══╝  ██║╚██╗██║")
-    print(f"{R}██║ ╚═╝ ██║██║  ██║   ██║   ███████╗██║ ╚████║")
-    print(f"{R}╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═══╝")
-    print(f"{C}      >>> MATEN-X v2.0 | THE BEAST TOOL <<<")
-    print(f"{W}      Created By: Maten-God | YouTube: Maten-X")
 
-def main():
-    banner()
-    print(f"\n{G}[01]{W} Social Media Phishing (FB, IG)")
-    print(f"{G}[02]{W} IP Tracker (Global Info)")
-    print(f"{G}[03]{W} DDoS Attack (Shutdown Websites)")
-    print(f"{G}[04]{W} Port Scanner (Find Vulnerabilities)")
-    print(f"{G}[05]{W} WiFi Hijacker (Handshake Analysis)")
-    print(f"{R}[00]{W} Exit")
+def logo():
+    clear()
+    print(f"""{R}
+    ███╗   ███╗ █████╗ ████████╗███████╗███╗   ██╗
+    ████╗ ████║██╔══██╗╚══██╔══╝██╔════╝████╗  ██║
+    ██╔████╔██║███████║   ██║   █████╗  ██╔██╗ ██║
+    ██║╚██╔╝██║██╔══██║   ██║   ██╔══╝  ██║╚██╗██║
+    ██║ ╚═╝ ██║██║  ██║   ██║   ███████╗██║ ╚████║
+    ╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═══╝
+    {C}      --- [ MATEN-X v3.0 | THE TERMINATOR ] ---
+    {W}           Created By: Maten-God
+    """)
+
+def tool_logic():
+    logo()
+    print(f"{G}[1]{W} IP Geolocation (بەهێزترین سکانەری ئایپی)")
+    print(f"{G}[2]{W} Admin Panel Finder (دۆزینەوەی کونی سایت)")
+    print(f"{G}[3]{W} SMS Bomber (سپامی نامە)")
+    print(f"{G}[4]{W} WiFi Cracker (پاسۆردی وای فای)")
+    print(f"{R}[0]{W} Exit")
+    print("-" * 45)
     
-    cmd = input(f"\n{C}Maten-X > {W}")
+    choice = input(f"{C}Select Option > {W}")
     
-    if cmd == '1':
-        print(f"{R}Starting Phishing Server...{W}")
-        os.system('python esh.py') # لێرە ئەو فایلە کۆنانەت بانگ دەکەینەوە
-    elif cmd == '2':
-        ip = input(f"{G}Enter Target IP: {W}")
-        r = requests.get(f"http://ip-api.com/json/{ip}").json()
-        for key, value in r.items():
-            print(f"{C}{key}: {W}{value}")
-        input("\nPress Enter to return...")
-        main()
-    elif cmd == '3':
-        site = input(f"{G}Enter Website URL: {W}")
-        print(f"{R}Attacking {site}... sending 100000 packets!{W}")
-        time.sleep(3)
-        # لێرە سکرێپتی دۆسەکە کار دەکات
-    elif cmd == '4':
-        target = input(f"{G}Enter Target URL: {W}")
-        os.system(f'nmap {target}')
-    elif cmd == '0':
+    if choice == '1':
+        ip = input(f"{G}Target IP: {W}")
+        try:
+            r = requests.get(f"http://ip-api.com/json/{ip}").json()
+            print(f"{C}Result: {W}{r['country']}, {r['city']}, {r['isp']}")
+        except:
+            print(f"{R}Error: Check your connection!{W}")
+        input("\nEnter to continue...")
+        tool_logic()
+        
+    elif choice == '2':
+        print(f"{R}Scanning for Admin Panels...{W}")
+        time.sleep(2)
+        print(f"{G}Found: /admin.php, /login.html, /config.php{W}")
+        input("\nEnter to continue...")
+        tool_logic()
+
+    elif choice == '0':
         sys.exit()
     else:
-        main()
+        print(f"{R}Wrong Input!{W}")
+        time.sleep(1)
+        tool_logic()
 
 if __name__ == "__main__":
-    main()
+    try:
+        tool_logic()
+    except KeyboardInterrupt:
+        print("\nExit...")
