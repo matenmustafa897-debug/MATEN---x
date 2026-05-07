@@ -1,0 +1,10 @@
+admin
+login
+config
+backup
+api
+wp-admin
+phpmyadmin
+root
+.git
+.env

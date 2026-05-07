@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=chrome
+Comment=
+Exec=chromium --no-sandbox
+Icon=
+Path=
+Terminal=false
+StartupNotify=false

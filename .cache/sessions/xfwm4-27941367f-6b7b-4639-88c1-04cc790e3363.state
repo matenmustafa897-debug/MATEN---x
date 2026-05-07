@@ -1,0 +1,34 @@
+[CLIENT] 0x1c00003
+  [CLIENT_ID] 20ce8c23e-31cb-47f3-838c-aff3ed51df3c
+  [CLIENT_LEADER] 0x1c00001
+  [WINDOW_ROLE] xfce4-terminal-1778102487-3463318710
+  [RES_NAME] xfce4-terminal
+  [RES_CLASS] Xfce4-terminal
+  [WM_NAME] Terminal
+  [WM_COMMAND] (1) "xfce4-terminal"
+  [GEOMETRY] (583,249,817,483)
+  [GEOMETRY-MAXIMIZED] (583,249,817,483)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x0
+[CLIENT] 0xe2ad78
+  [CLIENT_ID] 2cceb853f-9363-4c5e-8225-4772ea71eec6
+  [CLIENT_LEADER] 0xe00001
+  [RES_NAME] xfce4-panel
+  [RES_CLASS] Xfce4-panel
+  [WM_NAME] Applications Menu
+  [WM_COMMAND] (1) "xfce4-panel"
+  [GEOMETRY] (1010,270,311,425)
+  [GEOMETRY-MAXIMIZED] (1010,270,311,425)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x0
+[CLIENT] 0x1a00004
+  [RES_NAME] chromium
+  [RES_CLASS] Chromium
+  [WM_NAME] New Tab - Chromium
+  [GEOMETRY] (27,0,2277,942)
+  [GEOMETRY-MAXIMIZED] (10,37,1050,2215)
+  [SCREEN] 0
+  [DESK] 0
+  [FLAGS] 0x10380

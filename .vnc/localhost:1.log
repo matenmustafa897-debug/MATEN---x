@@ -1,0 +1,198 @@
+
+Xvnc TigerVNC 1.16.2 - built Apr 29 2026 05:55:51
+Copyright (C) 1999-2026 TigerVNC team and many others (see README.rst)
+See https://www.tigervnc.org for information on TigerVNC.
+Underlying X server release 12101016
+
+Built without GBM support
+Failed to initialize DRI3 extension
+Sync Extension 3.1
+
+Thu May  7 00:02:23 2026
+ vncext:      VNC extension running!
+ vncext:      Listening for VNC connections on local interface(s), port 5901
+ vncext:      Created VNC server for screen 0
+[dix] Could not init font path element /data/data/com.termux/files/usr/share/fonts/misc/, removing from list!
+[dix] Could not init font path element /data/data/com.termux/files/usr/share/fonts/TTF/, removing from list!
+[dix] Could not init font path element /data/data/com.termux/files/usr/share/fonts/OTF/, removing from list!
+[dix] Could not init font path element /data/data/com.termux/files/usr/share/fonts/Type1/, removing from list!
+[dix] Could not init font path element /data/data/com.termux/files/usr/share/fonts/100dpi/, removing from list!
+[dix] Could not init font path element /data/data/com.termux/files/usr/share/fonts/75dpi/, removing from list!
+Popen: `"/data/data/com.termux/files/usr/bin/xkbcomp" -w 1 "-R/data/data/com.termux/files/usr/share/X11/xkb" -xkm "-" -em1 "The XKEYBOARD keymap compiler (xkbcomp) reports:" -emp "> " -eml "Errors from xkbcomp are not fatal to the X server" "/data/data/com.termux/files/usr/tmp/server-1.xkm"', fp = 0xb40000744755c018
+Pclose: fp = 0xb40000744755c018
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Multiple symbols for level 1/group 1 on key <FK23>
+>                   Using F23, ignoring XF86TouchpadOff
+> Warning:          Symbol map for key <FK23> redefined
+>                   Using last definition for conflicting fields
+> Warning:          Symbol map for key <FK24> redefined
+>                   Using last definition for conflicting fields
+Errors from xkbcomp are not fatal to the X server
+Loaded XKB keymap /data/data/com.termux/files/usr/tmp/server-1.xkm, defined=0x7f
+client(0): Reserved pid(22547).
+client(0): Reserved cmdname(/data/data/com.termux/files/usr/bin/Xvnc) and cmdargs(:1 -auth /data/data/com.termux/files/home/.Xauthority -desktop localhost:1 () -geometry 1024x768 -rfbauth /data/data/com.termux/files/home/.vnc/passwd -rfbport 5901 -localhost).
+[mi] mieq: warning: overriding existing handler 0x0 with 0x598bedae60 for event 2
+[mi] mieq: warning: overriding existing handler 0x0 with 0x598bedae60 for event 3
+/data/data/com.termux/files/home/.vnc/xstartup: 7: aterm: not found
+/data/data/com.termux/files/home/.vnc/xstartup: 11: twm: not found
+client(200000): Reserved pid(22794).
+client(200000): Reserved cmdname(dbus-launch) and cmdargs(--exit-with-session xfce4-session).
+AllocNewConnection: client index = 1, socket fd = 8, local = 1
+client(400000): Reserved pid(22797).
+client(400000): Reserved cmdname(dbus-launch) and cmdargs(--exit-with-session xfce4-session).
+AllocNewConnection: client index = 2, socket fd = 9, local = 1
+client(600000): Reserved pid(22794).
+client(600000): Reserved cmdname(xfce4-session) and cmdargs(NULL).
+AllocNewConnection: client index = 3, socket fd = 10, local = 1
+client(800000): Reserved pid(22815).
+client(800000): Reserved cmdname(xfwm4) and cmdargs(NULL).
+AllocNewConnection: client index = 4, socket fd = 12, local = 1
+client(a00000): Reserved pid(22830).
+client(a00000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 5, socket fd = 13, local = 1
+client(c00000): Reserved pid(22830).
+client(c00000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 6, socket fd = 15, local = 1
+client(c00000): Released pid(22830).
+client(c00000): Released cmdline(xfsettingsd) and cmdargs(NULL).
+client(c00000): Reserved pid(22830).
+client(c00000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 6, socket fd = 15, local = 1
+client(e00000): Reserved pid(22841).
+client(e00000): Reserved cmdname(xfce4-panel) and cmdargs(NULL).
+AllocNewConnection: client index = 7, socket fd = 16, local = 1
+client(c00000): Released pid(22830).
+client(c00000): Released cmdline(xfsettingsd) and cmdargs(NULL).
+client(c00000): Reserved pid(22841).
+client(c00000): Reserved cmdname(xfce4-panel) and cmdargs(NULL).
+AllocNewConnection: client index = 6, socket fd = 15, local = 1
+client(1000000): Reserved pid(22847).
+client(1000000): Reserved cmdname(Thunar) and cmdargs(--daemon).
+AllocNewConnection: client index = 8, socket fd = 17, local = 1
+client(c00000): Released pid(22841).
+client(c00000): Released cmdline(xfce4-panel) and cmdargs(NULL).
+client(c00000): Reserved pid(22854).
+client(c00000): Reserved cmdname(xfdesktop) and cmdargs(NULL).
+AllocNewConnection: client index = 6, socket fd = 15, local = 1
+client(1200000): Reserved pid(22854).
+client(1200000): Reserved cmdname(xfdesktop) and cmdargs(NULL).
+AllocNewConnection: client index = 9, socket fd = 18, local = 1
+client(1400000): Reserved pid(22861).
+client(1400000): Reserved cmdname(xfce4-power-manager) and cmdargs(NULL).
+AllocNewConnection: client index = 10, socket fd = 14, local = 1
+client(1600000): Reserved pid(22864).
+client(1600000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+AllocNewConnection: client index = 11, socket fd = 19, local = 1
+client(1800000): Reserved pid(22863).
+client(1800000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 12, socket fd = 23, local = 1
+client(1800000): Released pid(22863).
+client(1800000): Released cmdline(xfsettingsd) and cmdargs(NULL).
+client(1800000): Reserved pid(22881).
+client(1800000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+AllocNewConnection: client index = 12, socket fd = 23, local = 1
+client(1800000): Released pid(22881).
+client(1800000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+client(1800000): Reserved pid(22910).
+client(1800000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libsystray.so 6 14680076 systray Status Tray Plugin Provides status notifier items (application indicators) and legacy systray items).
+AllocNewConnection: client index = 12, socket fd = 23, local = 1
+client(1200000): Released pid(22854).
+client(1200000): Released cmdline(xfdesktop) and cmdargs(NULL).
+client(1200000): Reserved pid(22938).
+client(1200000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libactions.so 10 14680077 actions Action Buttons Log out, lock or other system actions).
+AllocNewConnection: client index = 9, socket fd = 18, local = 1
+client(1a00000): Reserved pid(23455).
+client(1a00000): Reserved cmdname(dbus-launch) and cmdargs(--exit-with-session xfce4-sessiontermux-x11 :1 -xstartup xfce4-session).
+AllocNewConnection: client index = 13, socket fd = 21, local = 1
+client(1c00000): Reserved pid(23458).
+client(1c00000): Reserved cmdname(dbus-launch) and cmdargs(--exit-with-session xfce4-sessiontermux-x11 :1 -xstartup xfce4-session).
+AllocNewConnection: client index = 14, socket fd = 26, local = 1
+client(1e00000): Reserved pid(24137).
+client(1e00000): Reserved cmdname(dbus-launch) and cmdargs(--exit-with-session xfce4-session).
+AllocNewConnection: client index = 15, socket fd = 27, local = 1
+client(2000000): Reserved pid(24140).
+client(2000000): Reserved cmdname(dbus-launch) and cmdargs(--exit-with-session xfce4-session).
+AllocNewConnection: client index = 16, socket fd = 28, local = 1
+client(2200000): Reserved pid(24137).
+client(2200000): Reserved cmdname(xfce4-session) and cmdargs(NULL).
+AllocNewConnection: client index = 17, socket fd = 29, local = 1
+client(2400000): Reserved pid(24178).
+client(2400000): Reserved cmdname(xfwm4) and cmdargs(NULL).
+AllocNewConnection: client index = 18, socket fd = 30, local = 1
+client(2400000): Released pid(24178).
+client(2400000): Released cmdline(xfwm4) and cmdargs(NULL).
+client(2400000): Reserved pid(24191).
+client(2400000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 18, socket fd = 30, local = 1
+client(2600000): Reserved pid(24191).
+client(2600000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 19, socket fd = 31, local = 1
+client(2600000): Released pid(24191).
+client(2600000): Released cmdline(xfsettingsd) and cmdargs(NULL).
+client(2600000): Reserved pid(24263).
+client(2600000): Reserved cmdname(xfce4-panel) and cmdargs(NULL).
+AllocNewConnection: client index = 19, socket fd = 31, local = 1
+client(2800000): Reserved pid(24263).
+client(2800000): Reserved cmdname(xfce4-panel) and cmdargs(NULL).
+AllocNewConnection: client index = 20, socket fd = 32, local = 1
+client(2800000): Released pid(24263).
+client(2800000): Released cmdline(xfce4-panel) and cmdargs(NULL).
+client(2800000): Reserved pid(24274).
+client(2800000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libsystray.so 6 39845899 systray Status Tray Plugin Provides status notifier items (application indicators) and legacy systray items).
+AllocNewConnection: client index = 20, socket fd = 24, local = 1
+client(2a00000): Reserved pid(24280).
+client(2a00000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libactions.so 10 39845900 actions Action Buttons Log out, lock or other system actions).
+AllocNewConnection: client index = 21, socket fd = 34, local = 1
+client(2c00000): Reserved pid(24317).
+client(2c00000): Reserved cmdname(Thunar) and cmdargs(--daemon).
+AllocNewConnection: client index = 22, socket fd = 32, local = 1
+client(2e00000): Reserved pid(24430).
+client(2e00000): Reserved cmdname(xfdesktop) and cmdargs(NULL).
+AllocNewConnection: client index = 23, socket fd = 37, local = 1
+client(3000000): Reserved pid(24430).
+client(3000000): Reserved cmdname(xfdesktop) and cmdargs(NULL).
+AllocNewConnection: client index = 24, socket fd = 38, local = 1
+client(3000000): Released pid(24430).
+client(3000000): Released cmdline(xfdesktop) and cmdargs(NULL).
+client(2e00000): Released pid(24430).
+client(2e00000): Released cmdline(xfdesktop) and cmdargs(NULL).
+client(2e00000): Reserved pid(24455).
+client(2e00000): Reserved cmdname(xfce4-power-manager) and cmdargs(NULL).
+AllocNewConnection: client index = 23, socket fd = 37, local = 1
+client(3000000): Reserved pid(24456).
+client(3000000): Reserved cmdname(xfsettingsd) and cmdargs(NULL).
+AllocNewConnection: client index = 24, socket fd = 38, local = 1
+client(3200000): Reserved pid(24457).
+client(3200000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+AllocNewConnection: client index = 25, socket fd = 39, local = 1
+client(3000000): Released pid(24456).
+client(3000000): Released cmdline(xfsettingsd) and cmdargs(NULL).
+client(3000000): Reserved pid(24472).
+client(3000000): Reserved cmdname(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+AllocNewConnection: client index = 24, socket fd = 38, local = 1
+client(3000000): Released pid(24472).
+client(3000000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+client(1400000): Released pid(22861).
+client(1400000): Released cmdline(xfce4-power-manager) and cmdargs(NULL).
+client(1600000): Released pid(22864).
+client(1600000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+client(e00000): Released pid(22841).
+client(e00000): Released cmdline(xfce4-panel) and cmdargs(NULL).
+client(1800000): Released pid(22910).
+client(1800000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libsystray.so 6 14680076 systray Status Tray Plugin Provides status notifier items (application indicators) and legacy systray items).
+client(600000): Released pid(22794).
+client(600000): Released cmdline(xfce4-session) and cmdargs(NULL).
+client(1200000): Released pid(22938).
+client(1200000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libactions.so 10 14680077 actions Action Buttons Log out, lock or other system actions).
+client(2200000): Released pid(24137).
+client(2200000): Released cmdline(xfce4-session) and cmdargs(NULL).
+client(2a00000): Released pid(24280).
+client(2a00000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libactions.so 10 39845900 actions Action Buttons Log out, lock or other system actions).
+client(2800000): Released pid(24274).
+client(2800000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/panel/wrapper-2.0) and cmdargs(/data/data/com.termux/files/usr/lib/xfce4/panel/plugins/libsystray.so 6 39845899 systray Status Tray Plugin Provides status notifier items (application indicators) and legacy systray items).
+client(2e00000): Released pid(24455).
+client(2e00000): Released cmdline(xfce4-power-manager) and cmdargs(NULL).
+client(3200000): Released pid(24457).
+client(3200000): Released cmdline(/data/data/com.termux/files/usr/lib/xfce4/notifyd/xfce4-notifyd) and cmdargs(NULL).
+client(2600000): Released pid(24263).
+client(2600000): Released cmdline(xfce4-panel) and cmdargs(NULL).

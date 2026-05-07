@@ -1,0 +1,29 @@
+2026/05/07-00:22:59.171 c02 Creating DB /data/data/com.termux/files/home/.config/chromium/Default/Local Storage/leveldb since it was missing.
+2026/05/07-00:22:59.200 c02 Reusing MANIFEST /data/data/com.termux/files/home/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2026/05/07-00:25:41.849 c04 Level-0 table #5: started
+2026/05/07-00:25:41.853 c04 Level-0 table #5: 103387 bytes OK
+2026/05/07-00:25:41.917 c04 Delete type=0 #3
+2026/05/07-00:25:51.086 c02 Level-0 table #7: started
+2026/05/07-00:25:51.089 c02 Level-0 table #7: 100479 bytes OK
+2026/05/07-00:25:51.110 c02 Delete type=0 #4
+2026/05/07-00:27:07.073 c02 Level-0 table #9: started
+2026/05/07-00:27:07.080 c02 Level-0 table #9: 122646 bytes OK
+2026/05/07-00:27:07.198 c02 Delete type=0 #6
+2026/05/07-00:29:42.256 c04 Level-0 table #11: started
+2026/05/07-00:29:42.262 c04 Level-0 table #11: 56577 bytes OK
+2026/05/07-00:29:42.319 c04 Delete type=0 #8
+2026/05/07-00:32:09.183 c04 Level-0 table #13: started
+2026/05/07-00:32:09.187 c04 Level-0 table #13: 69170 bytes OK
+2026/05/07-00:32:09.245 c04 Delete type=0 #10
+2026/05/07-00:37:09.184 c04 Level-0 table #15: started
+2026/05/07-00:37:09.188 c04 Level-0 table #15: 46777 bytes OK
+2026/05/07-00:37:09.204 c04 Delete type=0 #12
+2026/05/07-00:37:09.204 c04 Compacting 4@0 + 1@1 files
+2026/05/07-00:37:09.213 c04 Generated table #16@0: 133 keys, 188807 bytes
+2026/05/07-00:37:09.213 c04 Compacted 4@0 + 1@1 files => 188807 bytes
+2026/05/07-00:37:09.216 c04 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/07-00:37:09.218 c04 Delete type=2 #7
+2026/05/07-00:37:09.218 c04 Delete type=2 #9
+2026/05/07-00:37:09.218 c04 Delete type=2 #11
+2026/05/07-00:37:09.218 c04 Delete type=2 #13
+2026/05/07-00:37:09.218 c04 Delete type=2 #15
